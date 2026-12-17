@@ -1,0 +1,85 @@
+<div id="surface">
+  <main>
+    <div id="stage">
+      <section id="intro">
+        <h1><span id="brand" aria-hidden="true"></span>login.example</h1>
+        <h2>
+          <span id="headline" aria-live="polite"
+            >正在验证您是否是真人。<span>这可能需要几秒钟时间。</span></span
+          >
+        </h2>
+        <div class="cloudbox">
+          <button
+            id="human"
+            data-state="ready"
+            role="checkbox"
+            aria-checked="false"
+            aria-live="polite"
+            aria-haspopup="dialog"
+            aria-controls="panel"
+          >
+            <span class="mark" aria-hidden="true">
+              <i class="box"></i>
+              <svg id="busy" class="cloudspin" viewBox="0 0 30 30"></svg>
+              <svg class="ok" viewBox="0 0 30 30">
+                <circle cx="15" cy="15" r="15" />
+                <path
+                  d="M7.5 15.5 13 20.5 22.5 11"
+                  pathLength="1"
+                  fill="none"
+                  stroke="#fff"
+                  stroke-width="3"
+                  stroke-linecap="square"
+                />
+              </svg>
+              <svg class="bad" viewBox="0 0 16 16">
+                <circle cx="8" cy="8" r="8" />
+                <path d="M8 3v6m0 1.8V13" fill="none" stroke="#fff" stroke-width="2" />
+              </svg>
+            </span>
+            <span id="humanLabel">验证您是真人</span>
+          </button>
+          <div class="cloudlogo">
+            <span id="cloud"></span>WAITFLARE
+            <div><button id="privacy">隐私</button> · <button id="terms">帮助</button></div>
+          </div>
+        </div>
+        <p id="explain">login.example 正在检查您的连接。</p>
+        <button class="textlink" id="why" aria-expanded="false" aria-controls="details">
+          <span aria-hidden="true">›</span>为什么会看到此页面？
+        </button>
+        <p id="details" hidden>
+          请完成验证后继续访问。如果验证超时，请重试。验证过程不需要您提供账号或密码。
+        </p>
+        <button id="retry" class="textlink" hidden>重新验证</button>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div>Ray ID: <code id="ray"></code></div>
+    <div>
+      性能和安全由 <button class="textlink" id="about">Waitflare</button> 提供<span>·</span
+      ><button class="textlink" id="sources">素材来源</button>
+    </div>
+  </footer>
+  <div id="layer" hidden>
+    <section id="panel" role="dialog" aria-modal="true" aria-label="人机验证" tabindex="-1" hidden>
+      <div id="content"></div>
+      <div id="problem" hidden role="alert"></div>
+      <div id="tools">
+        <button id="reload" title="换一张" aria-label="刷新验证"></button>
+        <button id="switch" hidden></button>
+        <button id="info" title="查看提示" aria-label="验证提示"></button>
+        <button id="verify" class="primary">验证</button>
+      </div>
+    </section>
+  </div>
+  <dialog id="dialog" aria-labelledby="caption">
+    <header>
+      <h3 id="caption"></h3>
+      <button id="dismiss" aria-label="关闭"></button>
+    </header>
+    <div id="message"></div>
+    <div id="actions"></div>
+  </dialog>
+</div>

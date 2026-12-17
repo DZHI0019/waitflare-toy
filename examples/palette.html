@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>今日色卡</title>
+    <style>
+      body {
+        margin: 0;
+        color: #162530;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+      }
+      main {
+        padding: 12vh 6vw;
+        margin: auto;
+        max-width: 36rem;
+      }
+      #color {
+        border-radius: 1rem;
+        background: #fce4cc;
+        padding: 4rem 1.5rem;
+      }
+      button {
+        margin: 1rem 1rem 0 0;
+        padding: 0.7rem 1rem;
+        font: inherit;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="palette" hidden>
+      <h1>今日色卡</h1>
+      <div id="color" aria-live="polite"></div>
+      <button id="draw">换个颜色</button>
+      <button id="restart">重新验证</button>
+    </main>
+    <div id="gate"></div>
+    <script src="./waitflare.js"></script>
+    <script>
+      const palette = document.querySelector('#palette');
+      const color = document.querySelector('#color');
+      const draw = document.querySelector('#draw');
+      const restart = document.querySelector('#restart');
+      const colors = [
+        ['杏仁', '#fce4cc'],
+        ['海盐', '#bce8ee'],
+        ['草芽', '#d1eab8'],
+      ];
+      let index = 0;
+      let instance;
+
+      function nextColor() {
+        const [name, value] = colors[index++ % colors.length];
+        color.textContent = name + ' · ' + value;
+        color.style.backgroundColor = value;
+      }
+
+      function verify() {
+        palette.hidden = true;
+        draw.onclick = null;
+        instance = window.Waitflare.mount(document.querySelector('#gate'), {
+          onResult({ outcome }) {
+            // 验证中间的绿勾可能被改判，只有最终通过才能打开色卡。
+            if (outcome !== 'passed') return;
+            instance.destroy();
+            instance = undefined;
+            palette.hidden = false;
+            draw.onclick = nextColor;
+            nextColor();
+            draw.focus();
+          },
+        });
+      }
+
+      restart.onclick = verify;
+      window.addEventListener('pagehide', () => instance?.destroy());
+      window.addEventListener('pageshow', (event) => {
+        if (event.persisted && palette.hidden) verify();
+      });
+      verify();
+    </script>
+  </body>
+</html>

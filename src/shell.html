@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>请稍候…</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="verification"></div>
+    <!--bundle-->
+    <script>
+      const container = document.getElementById('verification');
+      function start() {
+        window.Waitflare.mount(container, { errorPage: 'random' });
+      }
+      const code = Number(new URLSearchParams(location.search).get('error'));
+      if ([500, 502, 520, 521, 522, 524, 525, 526].includes(code)) {
+        const preview = window.Waitflare.mountError(container, {
+          code,
+          onRetry() {
+            preview.destroy();
+            start();
+          },
+        });
+      } else start();
+    </script>
+    <noscript>请启用 JavaScript 后继续。</noscript>
+  </body>
+</html>

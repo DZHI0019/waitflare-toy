@@ -1,0 +1,212 @@
+[
+  {
+    "file": "0.wav",
+    "digit": 0,
+    "syllable": "ling2",
+    "title": "Audio-CMN · 零 (ling2)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-ling2.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "54782323253bd5aa8fe37e426d2d1e523029f44f",
+    "trimMs": [
+      315,
+      867
+    ]
+  },
+  {
+    "file": "1.wav",
+    "digit": 1,
+    "syllable": "yi1",
+    "title": "Audio-CMN · 一 (yi1)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-yi1.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "27abd2fa158a8fe30b55583d8b8d9408bfbe6eb0",
+    "trimMs": [
+      252,
+      720
+    ]
+  },
+  {
+    "file": "2.wav",
+    "digit": 2,
+    "syllable": "er4",
+    "title": "Audio-CMN · 二 (er4)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-er4.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "f7d8571876d49bcb2ccdf0828d0dc0944d4dbb76",
+    "trimMs": [
+      268,
+      575
+    ]
+  },
+  {
+    "file": "3.wav",
+    "digit": 3,
+    "syllable": "san1",
+    "title": "Audio-CMN · 三 (san1)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-san1.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "6d9880ce5e0372f3fc48d8d04f705503fcb9d369",
+    "trimMs": [
+      288,
+      842
+    ]
+  },
+  {
+    "file": "4.wav",
+    "digit": 4,
+    "syllable": "si4",
+    "title": "Audio-CMN · 四 (si4)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-si4.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "5c65301742a35462e02f8f2977b2abff3062843a",
+    "trimMs": [
+      237,
+      832
+    ]
+  },
+  {
+    "file": "5.wav",
+    "digit": 5,
+    "syllable": "wu3",
+    "title": "Audio-CMN · 五 (wu3)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-wu3.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "cdb167fea95877c88c119f05a82f5aa3f004bf92",
+    "trimMs": [
+      262,
+      1166
+    ]
+  },
+  {
+    "file": "6.wav",
+    "digit": 6,
+    "syllable": "liu4",
+    "title": "Audio-CMN · 六 (liu4)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-liu4.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "88148e73e9e08d9c42c72042e639ea9ff942dcef",
+    "trimMs": [
+      220,
+      722
+    ]
+  },
+  {
+    "file": "7.wav",
+    "digit": 7,
+    "syllable": "qi1",
+    "title": "Audio-CMN · 七 (qi1)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-qi1.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "9e1f8f932a9f4ffc69111bb74942511a04d92748",
+    "trimMs": [
+      230,
+      812
+    ]
+  },
+  {
+    "file": "8.wav",
+    "digit": 8,
+    "syllable": "ba1",
+    "title": "Audio-CMN · 八 (ba1)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-ba1.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "29db47cb53f866c7a222b2af81ec339c0040fcc7",
+    "trimMs": [
+      245,
+      669
+    ]
+  },
+  {
+    "file": "9.wav",
+    "digit": 9,
+    "syllable": "jiu3",
+    "title": "Audio-CMN · 九 (jiu3)",
+    "source": "https://github.com/hugolpz/audio-cmn/blob/master/64k/syllabs/cmn-jiu3.mp3",
+    "author": "Chen Wang, Hugo Pierre Lopez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "collection": "https://github.com/hugolpz/audio-cmn/",
+    "attribution": "Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.",
+    "copyright": "© 2013 Wang Chen, Lopez Hugo, Vion Nicolas",
+    "originalLicense": "CC BY-SA 3.0",
+    "originalLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "裁剪留白，滤除低频噪声，首尾淡化，调整响度，转换为 24 kHz 单声道 16 位 PCM WAV。",
+    "gitBlob": "5510be96aa21473e72fb0c48a370011eb633d62d",
+    "trimMs": [
+      291,
+      968
+    ]
+  }
+]

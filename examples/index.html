@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Waitflare 接入示例</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        font: 17px/1.65 system-ui;
+        margin: 12vh auto;
+        padding: 0 24px;
+        max-width: 620px;
+        color: #202124;
+      }
+      button {
+        font: inherit;
+        padding: 8px 18px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="home" hidden>
+      <h1>Toy 内容区</h1>
+      <p id="result">完成验证后，此处显示宿主内容。</p>
+      <button id="again">重新验证</button>
+    </main>
+    <div id="slot"></div>
+    <script src="./waitflare.js"></script>
+    <script>
+      const home = document.querySelector('#home');
+      const slot = document.querySelector('#slot');
+      let instance;
+      function start() {
+        home.hidden = true;
+        instance = window.Waitflare.mount(slot, {
+          onResult({ outcome }) {
+            // 只在最终通过时展示内容。拒绝或过期时，组件本身提供重试按钮。
+            if (outcome !== 'passed') return;
+            instance.destroy();
+            instance = undefined;
+            home.hidden = false;
+            document.querySelector('#result').textContent =
+              '已收到通过结果。这里可以换成你的 Toy。';
+            document.querySelector('#again').focus();
+          },
+        });
+      }
+      document.querySelector('#again').addEventListener('click', start);
+      window.addEventListener('pagehide', () => instance?.destroy());
+      window.addEventListener('pageshow', (event) => {
+        if (event.persisted && home.hidden) start();
+      });
+      start();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,847 @@
+[
+  {
+    "title": "Traffic Light under Blue Sky",
+    "author": "Somnusalis Somnusalis",
+    "source": "https://www.pexels.com/photo/traffic-light-under-blue-sky-8282820/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "position": [
+      42,
+      50
+    ],
+    "answer": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10
+    ],
+    "kind": "light",
+    "file": "street-d118b48dfc1f.webp"
+  },
+  {
+    "title": "Traffic Lights against Blue Sky",
+    "author": "Arturo A",
+    "source": "https://www.pexels.com/photo/traffic-lights-against-blue-sky-17879210/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "position": [
+      50,
+      26
+    ],
+    "answer": [
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ],
+    "kind": "light",
+    "file": "street-edbf809f26b0.webp"
+  },
+  {
+    "title": "Traffic Lights with Red Light on",
+    "author": "AS Photography",
+    "source": "https://www.pexels.com/photo/traffic-lights-with-red-light-on-190448/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "position": [
+      58,
+      50
+    ],
+    "answer": [
+      2,
+      3,
+      6,
+      7,
+      10,
+      11
+    ],
+    "kind": "light",
+    "file": "street-6241ecb8c70e.webp"
+  },
+  {
+    "title": "Urban Traffic Light Against Clear Blue Sky",
+    "author": "Efe Burak Baydar",
+    "source": "https://www.pexels.com/photo/urban-traffic-light-against-clear-blue-sky-35380639/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "position": [
+      50,
+      50
+    ],
+    "answer": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "kind": "light",
+    "file": "street-3fb902fcb191.webp"
+  },
+  {
+    "title": "Beige city bike parked and leaning on concrete wall",
+    "author": "Angel Santos",
+    "source": "https://unsplash.com/photos/beige-city-bike-parked-and-leaning-on-concrete-wall-wE2_8cbIEJQ",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "position": [
+      50,
+      90
+    ],
+    "kind": "bike",
+    "answer": [
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "file": "street-7b6e6b898b77.webp"
+  },
+  {
+    "title": "Commuters bike parked on light post",
+    "author": "Boris Dunand",
+    "source": "https://unsplash.com/photos/commuters-bike-parked-on-light-post-UI3zQPG6L_M",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "bike",
+    "answer": [
+      9,
+      10,
+      13,
+      14
+    ],
+    "file": "street-6b80f1161c0e.webp"
+  },
+  {
+    "title": "Gray fixie bike leaning on black wall",
+    "author": "Robert Bye",
+    "source": "https://unsplash.com/photos/gray-fixie-bike-leaning-on-black-wall-tG36rvCeqng",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "bike",
+    "answer": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "street-1d9c50795155.webp"
+  },
+  {
+    "title": "A bicycle parked on a railing",
+    "author": "Polina Kuzovkova",
+    "source": "https://unsplash.com/photos/a-bicycle-parked-on-a-railing-jAZdY6bzGh0",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "bike",
+    "answer": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "optional": [
+      15
+    ],
+    "file": "street-6eecf339a823.webp"
+  },
+  {
+    "title": "Red bicycle parked beside brown wood wall at daytime",
+    "author": "Annie Spratt",
+    "source": "https://unsplash.com/photos/red-bicycle-parked-beside-brown-wood-wall-at-daytime-_rPzfuPWxMU",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "position": [
+      100,
+      50
+    ],
+    "kind": "bike",
+    "answer": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "file": "street-45d02a73aa62.webp"
+  },
+  {
+    "title": "Going down stairs outside (Unsplash).jpg",
+    "author": "Dawid Zawiła",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGoing_down_stairs_outside_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-a92a8fec847b.webp"
+  },
+  {
+    "title": "Outdoor train railway (Unsplash).jpg",
+    "author": "Will Langenberg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOutdoor_train_railway_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-333a3cdc1e5a.webp"
+  },
+  {
+    "title": "Road along steep mountains (Unsplash).jpg",
+    "author": "Mark Basarab",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARoad_along_steep_mountains_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-82e85a68edf5.webp"
+  },
+  {
+    "title": "The Road (Unsplash).jpg",
+    "author": "dan carlson",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThe_Road_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-cef5f242942d.webp"
+  },
+  {
+    "title": "Old mountain road (Unsplash).jpg",
+    "author": "Jens Herrndorff",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOld_mountain_road_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-25ff5cf91a12.webp"
+  },
+  {
+    "title": "Sunset at the bridge (Unsplash).jpg",
+    "author": "David Paschke",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASunset_at_the_bridge_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-e6e8b4c456a8.webp"
+  },
+  {
+    "title": "Old hippie bus (Unsplash).jpg",
+    "author": "Kyle Szegedi",
+    "source": "https://commons.wikimedia.org/wiki/File%3AOld_hippie_bus_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-1447c31a6359.webp"
+  },
+  {
+    "title": "Light rails on a San Francisco bridge (Unsplash).jpg",
+    "author": "Artur Westergren",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALight_rails_on_a_San_Francisco_bridge_%28Unsplash%29.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "position": [
+      50,
+      50
+    ],
+    "kind": "other",
+    "file": "street-3b80b78ca19d.webp"
+  },
+  {
+    "kind": "sky",
+    "position": [
+      50,
+      50
+    ],
+    "title": "City view with blue sky",
+    "author": "Ghost Presenter",
+    "source": "https://commons.wikimedia.org/wiki/File:City_view_with_blue_sky.jpeg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "street-d20e10edf51a.webp"
+  },
+  {
+    "file": "extra-light-17.webp",
+    "kind": "light",
+    "position": [
+      40,
+      50
+    ],
+    "title": "Traffic light, traffic control, electricity, wire, architecture, urban, street, light",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/miscellaneous/traffic-light-traffic-control-electricity-wire-architecture-urban-street-light",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "optional": [
+      1,
+      2
+    ]
+  },
+  {
+    "file": "extra-light-11.webp",
+    "kind": "light",
+    "position": [
+      60,
+      50
+    ],
+    "title": "Light, red, semaphore, intersection, traffic, warning, safety, control",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/objects/electronics-devices/light-red-semaphore-intersection-traffic-warning-safety-control",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ]
+  },
+  {
+    "file": "extra-light-45.webp",
+    "kind": "light",
+    "position": [
+      50,
+      30
+    ],
+    "title": "crosswalk, traffic control, traffic light, traffic, crossroads, crossing over, pedestrian, semaphore, equipment, signal",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/media/crosswalk-traffic-control-traffic-light-traffic-crossroads",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      6,
+      7
+    ],
+    "optional": [
+      3
+    ]
+  },
+  {
+    "file": "extra-light-70.webp",
+    "kind": "light",
+    "position": [
+      0,
+      50
+    ],
+    "title": "rail, traffic, light green, light",
+    "author": "Marcelo",
+    "source": "https://pixnio.com/objects/electronics-devices/rail-traffic-light-green-light-on",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      6,
+      7,
+      10,
+      11,
+      14,
+      15
+    ],
+    "optional": [
+      2,
+      3
+    ]
+  },
+  {
+    "file": "extra-light-47.webp",
+    "kind": "light",
+    "position": [
+      50,
+      25
+    ],
+    "title": "semaphore, green light, traffic control, traffic light, traffic jam, night, frost, frosty, winter, ice crystal",
+    "author": "Drazen Nesic",
+    "source": "https://pixnio.com/media/semaphore-green-light-traffic-control-traffic-light-traffic-jam",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "file": "extra-light-48.webp",
+    "kind": "light",
+    "position": [
+      0,
+      50
+    ],
+    "title": "electricity, red light, traffic control, traffic light, semaphore, warning, safety, light, intersection, street",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/media/electricity-red-light-traffic-control-traffic-light-semaphore",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15
+    ],
+    "optional": [
+      1
+    ]
+  },
+  {
+    "file": "extra-light-54.webp",
+    "kind": "light",
+    "position": [
+      20,
+      50
+    ],
+    "title": "railway station, traffic control, traffic light, tree, nature, wood, outdoors, environment",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/miscellaneous/railway-station-traffic-control-traffic-light-tree-nature-wood-outdoors-environment",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      6,
+      7,
+      10,
+      11,
+      14,
+      15
+    ]
+  },
+  {
+    "file": "extra-light-53.webp",
+    "kind": "light",
+    "position": [
+      38,
+      50
+    ],
+    "title": "semaphore, traffic control, traffic light, apparatus, equipment, traffic, safety, industry",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/objects/electronics-devices/electric-lights-pictures/semaphore-traffic-control-traffic-light-apparatus-equipment-traffic-safety-industry",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "optional": [
+      7
+    ]
+  },
+  {
+    "file": "extra-light-72.webp",
+    "kind": "light",
+    "position": [
+      20,
+      50
+    ],
+    "title": "rail, traffic, light, sky",
+    "author": "Marcelo",
+    "source": "https://pixnio.com/objects/electronics-devices/rail-traffic-light-against-sky",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  },
+  {
+    "file": "extra-bike-p02.webp",
+    "kind": "bike",
+    "position": [
+      70,
+      50
+    ],
+    "title": "bicycle, parking, street, asphalt, city, transport",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/sport/biking-sport/bicycle-parking-street-asphalt-city-transport",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "file": "extra-bike-p03.webp",
+    "kind": "bike",
+    "position": [
+      100,
+      50
+    ],
+    "title": "bicycle, parking lot, urban area, wheel, street, road, pavement, city",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/sport/biking-sport/bicycle-parking-lot-urban-area-wheel-street-road-pavement-city",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "optional": [
+      3,
+      11,
+      14
+    ]
+  },
+  {
+    "file": "extra-bike-p04.webp",
+    "kind": "bike",
+    "position": [
+      24,
+      50
+    ],
+    "title": "Bicicleta, calle",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/es/deporte/ciclismo-sport/bicicleta-calle",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "optional": [
+      2
+    ]
+  },
+  {
+    "file": "extra-bike-p07.webp",
+    "kind": "bike",
+    "position": [
+      50,
+      100
+    ],
+    "title": "駐車場, 自転車に乗ること, ヘッドライト, 座席, サイクル, ホイール, 自転車, 通り, ヴィンテージ, 古い",
+    "author": "Bicanski",
+    "source": "https://pixnio.com/ja/media/ja-2741744",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "file": "extra-bike-p08.webp",
+    "kind": "bike",
+    "position": [
+      0,
+      50
+    ],
+    "title": "Roue, bicyclette, clôture, asphalte, rue, route",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/fr/sport-fr/velo-sports/roue-bicyclette-cloture-asphalte-rue-route",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "file": "extra-bike-p12.webp",
+    "kind": "bike",
+    "position": [
+      23,
+      50
+    ],
+    "title": "bicycle, wood, door, wooden, abandoned, house, barn, old, rustic",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/wallpapers/bicycle-wood-door-wooden-abandoned-house-barn-old-rustic",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "optional": [
+      11,
+      15
+    ]
+  },
+  {
+    "file": "extra-bike-p14.webp",
+    "kind": "bike",
+    "position": [
+      50,
+      50
+    ],
+    "title": "mountain bike, wheel, biker, cyclist, adventure, race, road, lifestyle, trail",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/sport/biking-sport/mountain-biking-pictures/mountain-bike-wheel-biker-cyclist-adventure-race-road-lifestyle-trail",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15
+    ],
+    "optional": [
+      6,
+      11
+    ]
+  },
+  {
+    "file": "extra-bike-p15.webp",
+    "kind": "bike",
+    "position": [
+      100,
+      50
+    ],
+    "title": "smile, male, bicyclist, street",
+    "author": "Amanda Mills, USCDCP",
+    "source": "https://pixnio.com/sport/biking-sport/smiling-male-bicyclist-on-street",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      6,
+      10
+    ],
+    "optional": [
+      14
+    ]
+  },
+  {
+    "file": "extra-bike-p16.webp",
+    "kind": "bike",
+    "position": [
+      50,
+      50
+    ],
+    "title": "tree, urban, water, bicycles, wood, river, road, street",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/travel/tree-urban-water-bicycles-wood-river-road-street",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "file": "extra-bike-p17.webp",
+    "kind": "bike",
+    "position": [
+      50,
+      50
+    ],
+    "title": "bicycle, rain, steet, bicycles",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/sport/biking-sport/bicycle-rain-steet-bicycles",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15
+    ]
+  },
+  {
+    "file": "extra-bike-p20.webp",
+    "kind": "bike",
+    "position": [
+      100,
+      50
+    ],
+    "title": "bicicleta, ciudad de negocios, empresario, calle, Carretera, vehículo, rueda, competencia, tráfico, ciclista",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/es/media/bicicleta-ciudad-de-negocios-empresario-calle-carretera",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "file": "extra-bike-p24.webp",
+    "kind": "bike",
+    "position": [
+      50,
+      50
+    ],
+    "title": "wicker basket, classic bicycle, street, iron, fence",
+    "author": "Pixnio（未署名）",
+    "source": "https://pixnio.com/sport/biking-sport/wicker-basket-classic-bicycle-street-iron-fence",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "answer": [
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ]
+  }
+]
